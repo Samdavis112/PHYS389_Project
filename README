@@ -1,0 +1,39 @@
+PHYS389 Project - Samuel Davis (39029611)
+=========================================
+
+Brief Description of Each File
+------------------------------
+- main.py: Creates the UI and manages the simulation, as well as orchestrating 
+plotting.
+
+- gas_plotting.py: Generates various plots of existing simulation data. Pressure,
+trajectories, (can even animate the gas but its very slow to run), particle speeds,
+total energy.
+
+- vdw_gas.py: Contains the gas class. Handles computation, stepping, and initalisation
+of the gas.
+
+- vdw_gas_io.py: Contains a reader and writer class to manage input/output of 
+simulation data.
+
+- test_vdw_gas.py: Contains various tests for the VanDerWaalsGas class.
+
+
+How To Run / Use
+----------------
+1. Ensure that the required python packages (see requirements.txt) are installed.
+
+2. Run "main.py". This will Launch a Terminal User Interface (TUI).
+   
+3. Use the TUI to enter the desired parameters for the Gas simulation.
+
+4. Press "Run" and wait for completion, indicated by step number and log. This will have created or 
+replaced "SimulationData.h5" in the output folder within the source directory.
+
+5. Plot desired variables by selecting the type of plot from the list and then press the 
+plot button. This will plot the first .h5 file found the output folder.
+
+6. Rename or move the file.
+
+6. To use multiplot, have multiple .h5 files in the output directory.
+

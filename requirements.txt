@@ -1,0 +1,7 @@
+numpy
+matplotlib
+pandas
+h5py
+numba
+textual
+scipy
